@@ -1,0 +1,10 @@
+2025-11-17 20:37:01 - Mainpipe - INFO - Log file created at: logs/pipeline_20251117_203701.txt
+2025-11-17 20:37:01 - Mainpipe - INFO - ============================================================
+2025-11-17 20:37:01 - Mainpipe - INFO - MAINPIPE ETL PROCESS STARTED
+2025-11-17 20:37:01 - Mainpipe - INFO - ============================================================
+2025-11-17 20:37:01 - Mainpipe - INFO - Loading configuration from: config.yaml
+2025-11-17 20:37:01 - Mainpipe - INFO - Configuration loaded successfully.
+2025-11-17 20:37:01 - Mainpipe - INFO - Delegating execution to Orchestrator...
+2025-11-17 20:45:58 - Mainpipe - INFO - ============================================================
+2025-11-17 20:45:58 - Mainpipe - INFO - PIPELINE EXECUTION COMPLETED SUCCESSFULLY
+2025-11-17 20:45:58 - Mainpipe - INFO - ============================================================

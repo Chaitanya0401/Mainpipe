@@ -1,0 +1,16 @@
+name: Mainpipe CI
+on: [push, pull_request]
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-python@v3
+        with:
+          python-version: "3.10"
+      - name: Install Deps
+        run: pip install -r requirements.txt flake8
+      - name: Lint
+        run: flake8 src --count --select=E9,F63,F7,F82 --show-source --statistics
+      - name: Build Docker
+        run: docker build . -t mainpipe:latest

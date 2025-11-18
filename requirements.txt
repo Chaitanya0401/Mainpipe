@@ -1,0 +1,13 @@
+ray[data]>=2.9.0
+pandas
+pyarrow
+fasttext-wheel
+tiktoken
+text_unidecode
+fsspec
+aiohttp
+requests
+numpy<2.0
+pyyaml
+nltk
+spacy
